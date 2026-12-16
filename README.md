@@ -6,32 +6,40 @@
 
 ## Overview
 
-HCR2 Custom Server is a standalone Python-based implementation designed to handle client connections, protocol communication, game sessions, and persistent player data.
+HCR2 Custom Server is an independent, Python-based server implementation for Hill Climb Racing 2. It is designed to manage client connections, protocol communication, game sessions, and player data.
 
-The project provides an experimental server-side environment with configurable networking, TLS support, and data management.
+The project provides an experimental server environment with configurable networking, TLS support, and persistent data management.
 
-## Project Status
+## Development Status
 
-**Experimental**
+**Experimental / In Development**
 
-This project is currently under development. Some functionality may be incomplete, and compatibility with different game versions is not guaranteed.
+The project is actively under development. Features may be incomplete, subject to change, or incompatible with other game versions. Stability and functionality are not guaranteed.
 
-## Credits & Contact
+## Setup Guide
 
-**Developer:** fmmouse
+For installation instructions, hosting configuration, and connection steps, refer to **[setup.txt](setup.txt)**.
 
-**Discord:** @fmmouse  
-**Telegram:** [t.me/fmmouse](https://t.me/fmmouse)
+## Developer & Contact
+
+**fmmouse**
+
+<p>
+  <a href="https://discord.com"><img src="https://img.shields.io/badge/Discord-fmmouss-5865F2?style=flat-square&logo=discord&logoColor=white" /></a>
+  <a href="https://t.me/fmmouse"><img src="https://img.shields.io/badge/Telegram-fmmouse-26A5E4?style=flat-square&logo=telegram&logoColor=white" /></a>
+</p>
 
 ## License
 
 **fmmouse Project License**
 
-All rights reserved. See [LICENSE](LICENSE) for complete licensing terms.
+All rights reserved. Use, modification, and redistribution are governed by the terms specified in the [LICENSE](LICENSE) file.
 
 ## Disclaimer
 
-This is an unofficial community project and is not affiliated with, endorsed by, or associated with **Fingersoft**.
+HCR2 Custom Server is an unofficial community-developed project. It is not affiliated with, endorsed by, or associated with Fingersoft.
+
+All third-party names and trademarks remain the property of their respective owners.
 
 ---
 
