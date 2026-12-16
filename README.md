@@ -4,12 +4,6 @@
   <a href="https://t.me/fmmouse"><img src="https://img.shields.io/badge/Telegram-fmmouse-26A5E4?style=flat-square&logo=telegram&logoColor=white" /></a>
 </p>
 
-# HCR2 Custom Server
-
-An experimental custom server implementation for Hill Climb Racing 2.
-
-**Developed and Maintained by fmmouse.**
-
 ## Overview
 
 HCR2 Custom Server is a standalone Python-based implementation designed to handle client connections, protocol communication, game sessions, and persistent player data.
