@@ -1,0 +1,49 @@
+HCR2 Custom Server Setup Guide
+
+1. Requirements
+
+- Game Version: 1.77.2
+- Architecture: ARM64 (arm64-v8a)
+- GameGuardian
+- Python 3
+- "ServerSwitcher[1.77.2]Open.lua"
+- "GameServer[Test].py"
+
+2. Host the Server
+
+Local Hosting
+
+- Install Python 3.
+- Open a terminal in the server file directory.
+- Run:
+  python GameServer[Test].py
+- Default Port: "22995"
+
+For the same device, use:
+- Host: "127.0.0.1"
+- Port: "22995"
+
+Remote Hosting
+
+- Upload the Python script to your server.
+- Make sure Python 3 is installed.
+- Start the server:
+  python GameServer[Test].py --host 0.0.0.0 --port 22995
+- Use your server's public IP address or domain.
+
+3. Connect to the Server
+
+- Execute "ServerSwitcher[1.77.2]Open.lua".
+- Open the script menu and select Switch Server.
+- Enter your server details:
+  - Host: Your IP address or domain
+  - Port: "22995"
+- Confirm and let the script connect.
+
+4. Notes
+
+- Do not remove, alter, or misrepresent the original credits.
+- Do not claim this project or its work as your own.
+- If you modify or redistribute the project, retain the original author credits and acknowledge your changes.
+
+Status: Experimental / In Development
