@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+.venv/
+
+# Environment
+.env
+.env.*
+
+# TLS Certificates and Private Keys
+*.pem
+*.key
+*.crt
+*.cer
+
+# Server Data
+server_data.json
+player_data.json
+*.db
+*.sqlite3
+
+# Logs and Temporary Files
+*.log
+*.tmp
+temp/
+tmp/
+
+# IDE and Editor
+.vscode/
+.idea/
+
+# Operating System
+.DS_Store
+Thumbs.db
